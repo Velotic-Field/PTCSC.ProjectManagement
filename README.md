@@ -2,7 +2,7 @@
 
 This sample ThingWorx application manages projects and tasks by site and department. It demonstrates assigning owners, attaching files, tracking completion, and reporting by status and priority.
 
-[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.ProjectManagement/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.ProjectManagement/releases/download/v1.0.0/PTCSC.ProjectManagement_V1.0.0_UserManual.docx)
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.ProjectManagement/releases/tag/v1.0.0) · [User manual](https://github.com/Velotic-Field/PTCSC.ProjectManagement/releases/download/v1.0.0/PTCSC.ProjectManagement_V1.0.0_UserManual.docx)
 
 ## Requirements
 
